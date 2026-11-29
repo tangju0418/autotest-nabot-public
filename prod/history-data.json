@@ -1,5 +1,17 @@
 [
   {
+    "build_number": "676",
+    "run_id": "46228545510-master",
+    "branch": "master",
+    "env": "prod",
+    "build_time": "2026-11-29 13:18:30",
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "broken": 0,
+    "skipped": 0
+  },
+  {
     "build_number": "675",
     "run_id": "46165880126-master",
     "branch": "master",

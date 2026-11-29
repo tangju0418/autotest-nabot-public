@@ -1,0 +1,9 @@
+{
+  "name": "GitHub Actions",
+  "type": "github",
+  "buildOrder": "676",
+  "buildName": "#676 master",
+  "buildUrl": "https://github.com/tangju0418/autotest-nabot-public/actions/runs/46228545510",
+  "reportUrl": "https://tangju0418.github.io/autotest-nabot-public/prod/reports/46228545510-master/",
+  "reportName": "Allure Report #676 master"
+}
