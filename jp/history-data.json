@@ -1,5 +1,17 @@
 [
   {
+    "build_number": "680",
+    "run_id": "46661912422-jp",
+    "branch": "jp",
+    "env": "jp",
+    "build_time": "2026-12-01 21:57:39",
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "broken": 0,
+    "skipped": 0
+  },
+  {
     "build_number": "679",
     "run_id": "46509367518-jp",
     "branch": "jp",
