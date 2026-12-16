@@ -1,5 +1,17 @@
 [
   {
+    "build_number": "701",
+    "run_id": "49709689078-develop",
+    "branch": "develop",
+    "env": "dev",
+    "build_time": "2026-12-16 11:24:26",
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "broken": 0,
+    "skipped": 0
+  },
+  {
     "build_number": "700",
     "run_id": "49462672621-develop",
     "branch": "develop",
