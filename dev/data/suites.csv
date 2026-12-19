@@ -1,2 +1,2 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","276","校验用户基本信息","src.testcases","2026-12-18","passed","2026-12-18","TestUserProfile","test_user_profile","",""
+"","345","校验用户基本信息","src.testcases","2026-12-19","passed","2026-12-19","TestUserProfile","test_user_profile","",""
