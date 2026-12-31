@@ -1,0 +1,12 @@
+{
+  "build_number": "742",
+  "run_id": "52904117050-develop",
+  "branch": "develop",
+  "env": "dev",
+  "build_time": "2026-12-31 12:50:26",
+  "total": 1,
+  "passed": 1,
+  "failed": 0,
+  "broken": 0,
+  "skipped": 0
+}
